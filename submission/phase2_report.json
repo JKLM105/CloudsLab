@@ -19,6 +19,8 @@
     "final_loss": 1.434,
     "param_count": 4935680
   },
-  "sample_text": "And spectine that is friend my noble,\nHimstrate with 'embercous averture father, scaral, it\n{epirceals advisolughting to the prenceive more;\nSuch would for rather, and what hoest slain Come,\nLike for ",
-  "gcs_url": "https://storage.googleapis.com/eurecomgpt-kleinhans-511408-eurecomgpt/model.safetensors"
+  "sample": "And spectine that is friend my noble,\nHimstrate with 'embercous averture father, scaral, it\n{epirceals advisolughting to the prenceive more;\nSuch would for rather, and what hoest slain Come,\nLike for ",
+  "model": {
+    "gcs_url": "https://storage.googleapis.com/eurecomgpt-kleinhans-511408-eurecomgpt/model.safetensors"
+  }
 }
