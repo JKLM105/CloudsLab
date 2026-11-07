@@ -1,0 +1,24 @@
+{
+  "attention": {
+    "naive_ms": 259.5,
+    "vectorized_ms": 1.07,
+    "speedup": 242.52
+  },
+  "threads": {
+    "1": 2626.348,
+    "2": 2124.304,
+    "4": 2417.745,
+    "8": 2770.359
+  },
+  "devices": {
+    "cpu_ms": 456561.0,
+    "gpu_ms": 12514.0
+  },
+  "training": {
+    "steps": 2000,
+    "final_loss": 1.434,
+    "param_count": 4935680
+  },
+  "sample_text": "And spectine that is friend my noble,\nHimstrate with 'embercous averture father, scaral, it\n{epirceals advisolughting to the prenceive more;\nSuch would for rather, and what hoest slain Come,\nLike for ",
+  "gcs_url": "https://storage.googleapis.com/eurecomgpt-kleinhans-511408-eurecomgpt/model.safetensors"
+}
