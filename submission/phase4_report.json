@@ -1,0 +1,27 @@
+{
+  "phase": "4",
+  "chat_url": "https://chat-i4dczcxa5a-uc.a.run.app",
+  "ui_url": "https://storage.googleapis.com/eurecomgpt-kleinhans-p3-eurecomgpt/index.html",
+  "before": {
+    "session_id": "grade-25d0c6",
+    "chat_replies": 3,
+    "instance": "9033ec43",
+    "store": "memory",
+    "history_status": 200,
+    "message_count": 6
+  },
+  "sample": {
+    "question": "love and death",
+    "reply": "\nHa! where I am the advingst'd in of the gold;\ncarresh bechand not what hone, wh",
+    "retrieved": [
+      45,
+      26,
+      33
+    ]
+  },
+  "after": {
+    "instance": "ba99f887",
+    "history_status": 404,
+    "message_count": 0
+  }
+}
