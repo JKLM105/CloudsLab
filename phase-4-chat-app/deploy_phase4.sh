@@ -41,7 +41,7 @@ gcloud builds submit phase-4-chat-app --tag "$IMAGE"
 
 echo "== Task 4: deploy to Cloud Run + grant BigQuery access"
 gcloud run deploy chat --image "$IMAGE" --region $REGION --allow-unauthenticated \
-  --min-instances=0 --max-instances=1 --memory=1Gi --port=8080 \
+  --min-instances=0 --max-instances=1 --cpu-boost --memory=1Gi --port=8080 \
   --set-env-vars="MODEL_URL=$MODEL_URL,BQ_TABLE=$BQ_TABLE"
 export CHAT_URL=$(gcloud run services describe chat --region $REGION --format='value(status.url)')
 export CR_SA=$(gcloud run services describe chat --region $REGION \
